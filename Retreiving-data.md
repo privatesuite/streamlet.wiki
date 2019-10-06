@@ -9,7 +9,7 @@ async () => {
   db.get(0) // {item: 'foo', number: 1}
 }
 ```
-Will Get the `n`<sup>th</sup> [non deleted](http://https://github.com/privatesuite/streamlet/wiki/a?=AddThisLater) item in the database
+Will Get the `n`<sup>th</sup> [non deleted](https://github.com/privatesuite/streamlet/wiki/Deleting-data) item in the database
 
 ### `db.find(fn)`
 ```js
