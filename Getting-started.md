@@ -20,8 +20,3 @@ app.listen(config.port, async () => {
 ```
 
 Ensure that before any operations on the database are done that `await db.init()` this will open an append stream on the file noted in `config.dbPath`
-
-# Variables of importance
-| Variable | Type | Description | Example
-| --- | --- | --- | --- |
-| file | String | The direct path to the database file | `path.join(__dirname, 'db.sl')`
