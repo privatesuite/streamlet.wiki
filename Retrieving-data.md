@@ -1,5 +1,5 @@
 Data in streamlet can be accessed via the following commands:
-
+Retrieving 
 ### `db.get(n)`
 ```js
 let db = new streamlet(path.join(__dirname, 'db.sl'))
