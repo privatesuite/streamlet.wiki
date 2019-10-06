@@ -5,7 +5,7 @@ Data is never actually deleted from the database file<sup>1</sup>, Instructions 
 let db = new streamlet(path.join(__dirname, 'db.sl'))
 
 async () => {
-  await db.init
+  await db.init()
   db.delete('hFkEXrkuRyGQAf8t7vzshw/0000000000')
 }
 ```
