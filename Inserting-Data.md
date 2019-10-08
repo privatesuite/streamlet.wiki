@@ -3,7 +3,7 @@
 let db = new streamlet(path.join(__dirname, 'db.sl'))
 
 async () => {
-  await db.init
+  await db.init()
   db.insert({item: 'foo', number: 1})
 }
 ```
@@ -13,7 +13,7 @@ async () => {
 let db = new streamlet(path.join(__dirname, 'db.sl'))
 
 async () => {
-  await db.init
+  await db.init()
   db.insertBulk([{item: 'foo', number: 1}, {item: 'bar', number: 2}])
 }
 ```
