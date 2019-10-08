@@ -5,7 +5,7 @@ Retrieving
 let db = new streamlet(path.join(__dirname, 'db.sl'))
 
 async () => {
-  await db.init
+  await db.init()
   db.get(0) // {item: 'foo', number: 1}
 }
 ```
@@ -16,7 +16,7 @@ Will Get the `n`<sup>th</sup> [non deleted](https://github.com/privatesuite/stre
 let db = new streamlet(path.join(__dirname, 'db.sl'))
 
 async () => {
-  await db.init
+  await db.init()
   await db.find(i => {return i.name === 'bar'?i:undefined}) // {item: 'bar', number: 2}
 }
 ```
@@ -27,7 +27,7 @@ async () => {
 let db = new streamlet(path.join(__dirname, 'db.sl'))
 
 async () => {
-  await db.init
+  await db.init()
   await db.findById(`hFkEXrkuRyGQAf8t7vzshw/0000000000`) // {item: 'foo', number: 1}
 }
 ```
